@@ -56,6 +56,12 @@ h3 { margin: 0; color: var(--paper); font-size: 2rem; }
 .page-hero h1 { max-width: 900px; font-size: clamp(3.7rem, 9vw, 8rem); }
 .placeholder { border: 1px solid var(--line); padding: 28px; color: var(--muted); background: rgba(255,255,255,.04); }
 .menu-intro { max-width: 640px; color: #c7cbca; }
+form { max-width: 520px; padding: 28px; background: #292d2e; border: 1px solid var(--line); }
+form label { display: grid; gap: 6px; }
+form input, form select { min-height: 48px; width: 100%; padding: 10px; color: #17191b; background: #f4f2ed; border: 1px solid #999; font: inherit; }
+button { cursor: pointer; }
+button:disabled { cursor: not-allowed; opacity: .55; }
+#demo-result { max-width: 520px; padding: 20px; overflow-wrap: anywhere; }
 .menu-list { margin: 50px 0 100px; border-top: 1px solid var(--line); }
 .menu-row { display: grid; grid-template-columns: 4rem 1fr auto; gap: 24px; align-items: center; padding: 28px 0; border-bottom: 1px solid var(--line); }
 .menu-row h2 { font-size: clamp(2rem, 4vw, 3.7rem); margin: 0 0 12px; }
