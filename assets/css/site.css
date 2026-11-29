@@ -55,6 +55,17 @@ h3 { margin: 0; color: var(--paper); font-size: 2rem; }
 .page-hero { padding: 70px 0 80px; }
 .page-hero h1 { max-width: 900px; font-size: clamp(3.7rem, 9vw, 8rem); }
 .placeholder { border: 1px solid var(--line); padding: 28px; color: var(--muted); background: rgba(255,255,255,.04); }
+.menu-intro { max-width: 640px; color: #c7cbca; }
+.menu-list { margin: 50px 0 100px; border-top: 1px solid var(--line); }
+.menu-row { display: grid; grid-template-columns: 4rem 1fr auto; gap: 24px; align-items: center; padding: 28px 0; border-bottom: 1px solid var(--line); }
+.menu-row h2 { font-size: clamp(2rem, 4vw, 3.7rem); margin: 0 0 12px; }
+.menu-row p { margin: 0; color: #c7cbca; }
+.menu-row a { min-height: 44px; display: inline-flex; align-items: center; }
+.metal-panel { padding: clamp(24px, 5vw, 60px); background: linear-gradient(140deg,#f4f2ed,#b9bcb7); color: #17191b; box-shadow: var(--shadow-deep); }
+.metal-panel h2, .metal-panel h3, .metal-panel p { color: #17191b; }
+.menu-filters { display: flex; flex-wrap: wrap; gap: 12px; margin: 30px 0; }
+.menu-filters a { min-height: 44px; display: inline-flex; align-items: center; padding: 0 18px; border: 1px solid currentColor; text-decoration: none; }
+@media (max-width: 600px) { .menu-row { grid-template-columns: 2rem 1fr; } .menu-row a { grid-column: 2; } .site-footer { padding-bottom: 100px; } }
 @media (max-width: 850px) { .wrap { width: min(100% - 36px, 1320px); } .site-nav, .header-inner > .button { display: none; } .menu-toggle { display: block; } .site-nav.is-open { position: absolute; inset: 78px 0 auto; display: grid; gap: 0; padding: 12px 18px 20px; background: var(--coal); } .site-nav.is-open a { padding: 14px 0; } .hero, .section--split { grid-template-columns: 1fr; gap: 40px; } .hero { padding: 80px 0; } .stage { min-height: 380px; } .cards { grid-template-columns: repeat(2, 1fr); } .footer-grid { grid-template-columns: 1fr 1fr; } .mobile-bar { position: fixed; right: 0; bottom: 0; left: 0; z-index: 20; display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid var(--line); background: rgba(16,18,20,.96); } .mobile-bar a { padding: 14px; color: var(--paper); font-size: .7rem; text-align: center; text-decoration: none; text-transform: uppercase; } }
 @media (max-width: 520px) { h1 { font-size: clamp(3.7rem, 19vw, 6rem); } .cards { grid-template-columns: 1fr; } .footer-grid { grid-template-columns: 1fr; } .metal-card { width: 88%; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; } }
