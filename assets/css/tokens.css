@@ -1,16 +1,16 @@
 :root {
-  --coal: #101214;
-  --graphite: #1b1e22;
-  --slate: #30353a;
-  --silver: #c7cbca;
-  --metal: #e8e6e1;
-  --paper: #f4f2ed;
-  --champagne: #c9a96a;
-  --ink: #17191b;
-  --muted: #9da2a4;
+  --coal: #171715;
+  --graphite: #242420;
+  --slate: #393a34;
+  --silver: #e1ddd3;
+  --metal: #dbd7cd;
+  --paper: #f1eee5;
+  --champagne: #c3ae85;
+  --ink: #262722;
+  --muted: #c1bcb0;
   --line: rgba(255,255,255,.14);
-  --display: Georgia, "Times New Roman", serif;
-  --sans: Arial, Helvetica, sans-serif;
+  --display: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+  --sans: "Segoe UI", Tahoma, Arial, sans-serif;
   --wrap: min(1320px, calc(100% - 64px));
   --radius-sharp: 2px;
   --shadow-deep: 0 30px 80px rgba(0,0,0,.48);

@@ -74,4 +74,44 @@ button:disabled { cursor: not-allowed; opacity: .55; }
 @media (max-width: 600px) { .menu-row { grid-template-columns: 2rem 1fr; } .menu-row a { grid-column: 2; } .site-footer { padding-bottom: 100px; } }
 @media (max-width: 850px) { .wrap { width: min(100% - 36px, 1320px); } .site-nav, .header-inner > .button { display: none; } .menu-toggle { display: block; } .site-nav.is-open { position: absolute; inset: 78px 0 auto; display: grid; gap: 0; padding: 12px 18px 20px; background: var(--coal); } .site-nav.is-open a { padding: 14px 0; } .hero, .section--split { grid-template-columns: 1fr; gap: 40px; } .hero { padding: 80px 0; } .stage { min-height: 380px; } .cards { grid-template-columns: repeat(2, 1fr); } .footer-grid { grid-template-columns: 1fr 1fr; } .mobile-bar { position: fixed; right: 0; bottom: 0; left: 0; z-index: 20; display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid var(--line); background: rgba(16,18,20,.96); } .mobile-bar a { padding: 14px; color: var(--paper); font-size: .7rem; text-align: center; text-decoration: none; text-transform: uppercase; } }
 @media (max-width: 520px) { h1 { font-size: clamp(3.7rem, 19vw, 6rem); } .cards { grid-template-columns: 1fr; } .footer-grid { grid-template-columns: 1fr; } .metal-card { width: 88%; } }
-@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; } }
+body { background: linear-gradient(155deg, #242420 0%, #191a18 52%, #2c2b26 100%); }
+body::before { opacity: .06; }
+.site-header { background: rgba(23, 23, 21, .97); }
+.header-inner { min-height: 88px; }
+.mark { width: 38px; height: 38px; border-color: #bca985; }
+.brand strong { font-family: var(--display); font-size: 1.1rem; letter-spacing: .2em; }
+.brand small { letter-spacing: .17em; }
+.site-nav a { display: inline-flex; min-height: 44px; align-items: center; color: #d6d0c4; }
+.button { letter-spacing: .14em; }
+.hero { min-height: min(840px, calc(100svh - 88px)); grid-template-columns: 1.15fr .85fr; gap: clamp(28px, 5vw, 80px); padding-block: clamp(80px, 11vw, 155px); }
+.hero h1 { font-size: clamp(4.3rem, 8.5vw, 9rem); line-height: .94; letter-spacing: -.055em; }
+.hero h1 em { font-weight: 400; color: #c6b99f; }
+.lead, .section p { color: #d1cbc0; line-height: 1.8; }
+.stage { min-height: 480px; }
+.stage::before { inset: 2% 8% 7% 0; clip-path: none; background: linear-gradient(135deg, #716f63, #363832 48%, #252721); box-shadow: 25px 35px 70px #0007; }
+.metal-card { min-height: 380px; width: 75%; padding: clamp(28px, 4vw, 55px); background: linear-gradient(135deg, #e8e5dc, #bcbcb3); display: flex; flex-direction: column; justify-content: space-between; }
+.metal-card .eyebrow { color: #494b40; }
+.metal-card p { color: #30332d; }
+.section { padding-block: clamp(76px, 10vw, 145px); }
+.section h2 { max-width: 750px; line-height: 1.05; }
+.cards { background: transparent; gap: 1px; }
+.card { min-height: 310px; border: 1px solid #e6dfcc32; background: linear-gradient(150deg, #4c4c43, #292b27); }
+.card:nth-child(2) { background: linear-gradient(150deg, #504b40, #282822); }
+.card:nth-child(3) { background: linear-gradient(150deg, #555954, #292d29); }
+.card:nth-child(4) { background: linear-gradient(150deg, #50493d, #282822); }
+.card h3 { line-height: 1.12; }
+.page-hero { padding-top: clamp(65px, 9vw, 130px); }
+.page-hero h1 { line-height: 1; }
+.menu-row { padding-block: 36px; }
+.menu-row h2 { line-height: 1.08; }
+.site-footer { background: #171715; }
+@media (max-width: 850px) { .hero { grid-template-columns: 1fr; min-height: 0; } .stage { min-height: 380px; } .site-nav.is-open { inset-block-start: 88px; } }
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes reveal-entry { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
+  .hero > div, .page-hero > h1, .page-hero > .eyebrow { animation: reveal-entry .7s var(--ease) both; }
+  .hero > .stage { animation-delay: .12s; }
+  @supports (animation-timeline: view()) {
+    .section, .menu-row, .metal-panel { animation: reveal-entry linear both; animation-timeline: view(); animation-range: entry 0% entry 35%; }
+  }
+}
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; animation: none !important; transition: none !important; } }
